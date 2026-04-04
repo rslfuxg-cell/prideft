@@ -27,4 +27,11 @@ class Clothes(models.Model):
     image = models.ImageField(upload_to='product/',
                               blank=True,
                               null=True,)
+    price = models.IntegerField()
+    descration = models.TextField()
+    create_data = models.DateTimeField(
+        auto_now_add=True,
+    )
+    def __str__(self):
+        return self.title 
 
