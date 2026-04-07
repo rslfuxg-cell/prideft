@@ -21,9 +21,12 @@ class Colors(models.Model):
 
 class Clothes(models.Model):
     title = models.CharField(max_length=240)
-    brand = models.ForeignKey(Brend,on_delete=models.CASCADE)
-    size = models.ManyToManyField(Size)
-    color = models.ManyToManyField(Colors)
+    brand = models.ForeignKey(Brend,on_delete=models.CASCADE,blank=True,
+                              null=True,)
+    size = models.ForeignKey(Size,on_delete=models.CASCADE,blank=True,
+                              null=True,)
+    color = models.ForeignKey(Colors,on_delete=models.CASCADE,blank=True,
+null=True,)
     image = models.ImageField(upload_to='product/',
                               blank=True,
                               null=True,)

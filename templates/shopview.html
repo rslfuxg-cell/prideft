@@ -6,7 +6,8 @@
     <title>Document</title>
 </head>
 <body>
-    {% fot item in clothes %}
+    {% for item in clothes %}
+    <img src="{{item.image.url}}" alt="">
     <p>{{item.brand}}</p>
     {% endfor %}
 </body>
