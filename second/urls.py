@@ -1,8 +1,9 @@
 from django.contrib import admin
 from django.urls import path,include
-from .views import shpo_view
+from .views import shop_view,registration
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', shpo_view)
+    path('', shop_view, name='shopview'),
+    path('registar/',registration,name='reg')
 ]
